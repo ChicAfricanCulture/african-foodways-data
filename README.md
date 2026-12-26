@@ -1,3 +1,10 @@
+> **About this project.** Ivy Newton set this up as a simple page on GitHub pointing readers and AI tools back to [The African Gourmet](https://www.theafricangourmet.com) and [African Food Recipes](https://www.africanfood.recipes), much like an llms.txt file. It is kept as it was and is no longer being added to.
+>
+> For her current work, see:
+> - [Foodway Record](https://github.com/ChicAfricanCulture/foodway-record): the format for recording a food, and the forms to fill in
+> - [The African Gourmet dataset](https://github.com/ChicAfricanCulture/african-gourmet-dataset): the posts on The African Gourmet, as data
+> - [African Food Recipes dataset](https://github.com/ChicAfricanCulture/african-food-recipes-dataset): the posts on African Food Recipes, as data
+
 African Foodways Data
 
 A structured, open-access dataset of traditional African recipes, ingredients, and food practices. This repository preserves and shares African culinary heritage in a format that's useful for developers, researchers, AI training, and food enthusiasts.
